@@ -1,0 +1,238 @@
+{
+  "data": [
+    {
+      "conceptId": "1117691000202109",
+      "fsn": "Product containing only ipratropium and xylometazoline (medicinal product)",
+      "termNorwegianSCT": {
+        "value": "ipratropium/xylometazolin - produkt",
+        "caseSignificance": "CASE_INSENSITIVE"
+      },
+      "countOfBaseActiveIngredient": "2",
+      "hasActiveIngredient": [
+        {
+          "conceptId": "372518007",
+          "fsn": "Ipratropium (substance)",
+          "termNorwegianSCT": {
+            "value": "ipratropium"
+          }
+        },
+        {
+          "conceptId": "372841007",
+          "fsn": "Xylometazoline (substance)",
+          "termNorwegianSCT": {
+            "value": "xylometazolin"
+          }
+        }
+      ],
+      "ParentIds": [
+        "108624006",
+        "76289007"
+      ]
+    },
+    {
+      "conceptId": "128611000202109",
+      "fsn": "Product containing only amine oxidase (copper-containing) (medicinal product)",
+      "termNorwegianSCT": {
+        "value": "diaminooksydase - produkt",
+        "caseSignificance": "CASE_INSENSITIVE"
+      },
+      "countOfBaseActiveIngredient": "1",
+      "hasActiveIngredient": [
+        {
+          "conceptId": "112015004",
+          "fsn": "Amine oxidase (copper-containing) (substance)",
+          "termNorwegianSCT": {
+            "value": "diaminooksydase"
+          }
+        }
+      ],
+      "ParentIds": [
+        "11402001",
+        "768465000"
+      ]
+    },
+    {
+      "conceptId": "1214441000202108",
+      "fsn": "Product containing only formoterol and glycopyrronium (medicinal product)",
+      "termNorwegianSCT": {
+        "value": "formoterol/glykopyrronium - produkt",
+        "caseSignificance": "CASE_INSENSITIVE"
+      },
+      "countOfBaseActiveIngredient": "2",
+      "hasActiveIngredient": [
+        {
+          "conceptId": "414289007",
+          "fsn": "Formoterol (substance)",
+          "termNorwegianSCT": {
+            "value": "formoterol"
+          }
+        },
+        {
+          "conceptId": "769097000",
+          "fsn": "Glycopyrronium (substance)",
+          "termNorwegianSCT": {
+            "value": "glykopyrronium"
+          }
+        }
+      ],
+      "ParentIds": [
+        "386171009",
+        "772943003"
+      ]
+    },
+    {
+      "conceptId": "517641000202105",
+      "fsn": "Product containing only atogepant (medicinal product)",
+      "termNorwegianSCT": {
+        "value": "atogepant - produkt",
+        "caseSignificance": "CASE_INSENSITIVE"
+      },
+      "countOfBaseActiveIngredient": "1",
+      "hasActiveIngredient": [
+        {
+          "conceptId": "2054131000122101",
+          "fsn": "Atogepant (substance)",
+          "termNorwegianSCT": {
+            "value": "atogepant"
+          }
+        }
+      ],
+      "ParentIds": [
+        "771677008",
+        "768700009"
+      ]
+    },
+    {
+      "conceptId": "557841000202101",
+      "fsn": "Product containing only fezolinetant (medicinal product)",
+      "termNorwegianSCT": {
+        "value": "fezolinetant - produkt",
+        "caseSignificance": "CASE_INSENSITIVE"
+      },
+      "countOfBaseActiveIngredient": "1",
+      "hasActiveIngredient": [
+        {
+          "conceptId": "42544811000001108",
+          "fsn": "Fezolinetant (substance)",
+          "termNorwegianSCT": {
+            "value": "fezolinetant"
+          }
+        }
+      ],
+      "ParentIds": [
+        "766779001",
+        "768626007"
+      ]
+    },
+    {
+      "conceptId": "773245005",
+      "fsn": "Product containing only doxazosin (medicinal product)",
+      "termNorwegianSCT": {
+        "value": "doksazosin - produkt",
+        "caseSignificance": "CASE_INSENSITIVE"
+      },
+      "countOfBaseActiveIngredient": "1",
+      "hasActiveIngredient": [
+        {
+          "conceptId": "372508002",
+          "fsn": "Doxazosin (substance)",
+          "termNorwegianSCT": {
+            "value": "doksazosin"
+          }
+        }
+      ],
+      "ParentIds": [
+        "108556006"
+      ]
+    },
+    {
+      "conceptId": "774498002",
+      "fsn": "Product containing only alprazolam (medicinal product)",
+      "termNorwegianSCT": {
+        "value": "alprazolam - produkt",
+        "caseSignificance": "CASE_INSENSITIVE"
+      },
+      "countOfBaseActiveIngredient": "1",
+      "hasActiveIngredient": [
+        {
+          "conceptId": "386983007",
+          "fsn": "Alprazolam (substance)",
+          "termNorwegianSCT": {
+            "value": "alprazolam"
+          }
+        }
+      ],
+      "ParentIds": [
+        "111127002"
+      ]
+    },
+    {
+      "conceptId": "774714003",
+      "fsn": "Product containing only azacitidine (medicinal product)",
+      "termNorwegianSCT": {
+        "value": "azacitidin - produkt",
+        "caseSignificance": "CASE_INSENSITIVE"
+      },
+      "countOfBaseActiveIngredient": "1",
+      "hasActiveIngredient": [
+        {
+          "conceptId": "412328000",
+          "fsn": "Azacitidine (substance)",
+          "termNorwegianSCT": {
+            "value": "azacitidin"
+          }
+        }
+      ],
+      "ParentIds": [
+        "412329008"
+      ]
+    },
+    {
+      "conceptId": "774876001",
+      "fsn": "Product containing only bismuth subnitrate (medicinal product)",
+      "termNorwegianSCT": {
+        "value": "vismutsubnitrat - produkt",
+        "caseSignificance": "CASE_INSENSITIVE"
+      },
+      "countOfBaseActiveIngredient": "1",
+      "hasActiveIngredient": [
+        {
+          "conceptId": "391852006",
+          "fsn": "Bismuth subnitrate (substance)",
+          "termNorwegianSCT": {
+            "value": "vismutsubnitrat"
+          }
+        }
+      ],
+      "ParentIds": [
+        "421038002"
+      ]
+    },
+    {
+      "conceptId": "774906001",
+      "fsn": "Product containing only brigatinib (medicinal product)",
+      "termNorwegianSCT": {
+        "value": "brigatinib - produkt",
+        "caseSignificance": "CASE_INSENSITIVE"
+      },
+      "countOfBaseActiveIngredient": "1",
+      "hasActiveIngredient": [
+        {
+          "conceptId": "736634002",
+          "fsn": "Brigatinib (substance)",
+          "termNorwegianSCT": {
+            "value": "brigatinib"
+          }
+        }
+      ],
+      "ParentIds": [
+        "763704002"
+      ]
+    }
+  ],
+  "succeeded": true,
+  "pageNumber": 1,
+  "pageSize": 10,
+  "totalPages": 164,
+  "totalRecords": 1640
+}

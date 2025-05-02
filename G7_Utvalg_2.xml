@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?aquarius {"metadata":{"schema":"mBook-nlh.xsd","res":"legemiddelhandboka"}}?>
+<mbook last_updated="2024-08-01T15:04:48">
+	<article id="G7">
+		<section_sub-2 id="Gk-07-gravid-4857" group="Sub2">
+			<heading id="Gk-07-gravid-4858">Tabell: Graviditet og legemidler (alfabetisk)<reference type="index" text="Graviditet og legemidler: tabell "/>
+				<reference type="index" text="Graviditetsliste"/>
+			</heading>
+			<section_sub-3 id="ss3-0">
+				<figure id="Gk-07-gravid-90" variant="b">
+					<table id="Gk-07-gravid-91" group="">
+						<tbody id="d1e351848" valign="top">
+							<tr id="d1e351849">
+								<td id="d1e351850" align="left">
+									<p id="Gk-07-gravid-112">
+										<highlight type="substance">Abakavir</highlight>
+									</p>
+								</td>
+								<td id="d1e351854" align="left">
+									<p id="Gk-07-gravid-114">Erfaring med bruk hos gravide er begrenset. Dyreforsøk har vist fosterskadelige effekter. Se <xref mid="mpublish-ref://live/Generelle/G7.xml#Gk-07-gravid-503" type="link"/>
+ </p>
+								</td>
+							</tr>
+							<tr id="d1e351893">
+								<td id="d1e351894" align="left">
+									<p id="Gk-07-gravid-143">
+										<highlight type="substance">Acetylcystein</highlight>
+									</p>
+								</td>
+								<td id="d1e351898" align="left">
+									<p id="Gk-07-gravid-145">Ingen holdepunkter for fosterskade</p>
+								</td>
+							</tr>
+							<tr id="d1e351901">
+								<td id="d1e351902" align="left">
+									<p id="Gk-07-gravid-148">
+										<highlight type="substance">Acetylsalisylsyre</highlight>
+									</p>
+								</td>
+								<td id="d1e351906" align="left">
+									<p id="Gk-07-gravid-150">Se <xref mid="mpublish-ref://live/Generelle/G7.xml#Gk-07-gravid-3439" type="link"/>
+ </p>
+								</td>
+							</tr>
+							<tr id="d1e351919">
+								<td id="d1e351920" align="left">
+									<p id="Gk-07-gravid-158">
+										<highlight type="substance">Acitretin</highlight>
+									</p>
+								</td>
+								<td id="d1e351924" align="left">
+									<p id="Gk-07-gravid-160">Gir høy frekvens av en rekke ulike misdannelser bl.a. i sentralnervesystemet, ansikt og hjerte. Må seponeres to år før ev. graviditet pga. lang halveringstid for fosterskadelige metabolitter. Se <xref mid="mpublish-ref://live/Generelle/G7.xml#Gk-07-gravid-3969" type="link"/>
+ </p>
+								</td>
+							</tr>
+							<tr id="d1e352666">
+								<td id="d1e352667" align="left">
+									<p id="Gk-07-gravid-503">
+										<highlight type="italic">Antivirale midler</highlight>
+									</p>
+								</td>
+								<td id="d1e352671" align="left">
+									<p id="Gk-07-gravid-506">Data mangler for de fleste antivirale midler. Dette er toksiske virkestoffer (de fleste er mutagene og teratogene i forsøksdyr) som man bør være forsiktig med under graviditet, med mindre sterke indikasjoner foreligger. For aciklovir  og lamivudin foreligger det imidlertid ingen holdepunkter for skadelige effekter. Ved nødvendig behandling, som ved hiv-infeksjon, vil man vanligvis kontinuere pågående effektiv behandling, og midlene brukes også for å forhindre infeksjon av barnet. Systemiske effekter kan ikke utelukkes ved lokal bruk. Se også de enkelte virkestoffene.<linefeed/></p>
+								</td>
+							</tr>
+						</tbody>
+					</table>
+				</figure>
+			</section_sub-3>
+			<section_sub-3 id="ss3-1">
+				<figure id="Gk-07-gravid-x101" variant="b">
+					<table id="Gk-07-gravid-x102" group="">
+						<tbody id="d1e352986" valign="top">
+							<tr id="d1e353210">
+								<td id="d1e353211" align="left">
+									<p id="Gk-07-gravid-726">
+										<highlight type="italic">Betalaktamantibiotika</highlight>
+									</p>
+								</td>
+								<td id="d1e353215" align="left">
+									<p id="Gk-07-gravid-729">Kan ansees for å være trygge, med visse reservasjoner for enkelte nyere virkestoffer der klinisk erfaring er begrenset. Se også de enkelte virkestoffene</p>
+								</td>
+							</tr>
+							<tr id="d1e353324">
+								<td id="d1e353325" align="left">
+									<p id="Gk-07-gravid-775">
+										<highlight type="italic">Bisfosfonater</highlight>
+									</p>
+								</td>
+								<td id="d1e353329" align="left">
+									<p id="Gk-07-gravid-778">Erfaring med bruk hos gravide er begrenset. Bisfosfonater kan gjennom sin farmakologiske effekt, med påvirkning av kalsiumhomeostasen, medføre en mulig risiko for fosteret og/eller det nyfødte barnet. Bør ikke brukes ved graviditet</p>
+								</td>
+							</tr>
+						</tbody>
+					</table>
+				</figure>
+			</section_sub-3>
+			<section_sub-3 id="ss3-2">
+				<figure id="Gk-07-gravid-x111" variant="b">
+					<table id="Gk-07-gravid-x112" group="">
+						<tbody id="d1e353585" valign="top">
+							<tr id="d1e353926">
+								<td id="d1e353927" align="left">
+									<p id="Gk-07-gravid-1027">
+										<highlight type="substance">Cytarabin</highlight>
+									</p>
+								</td>
+								<td id="d1e353931" align="left">
+									<p id="Gk-07-gravid-1029">Se <xref mid="mpublish-ref://live/Generelle/G7.xml#Gk-07-gravid-1032" type="link"/>
+ </p>
+								</td>
+							</tr>
+							<tr id="d1e353935">
+								<td id="d1e353936" align="left">
+									<p id="Gk-07-gravid-1032">
+										<highlight type="italic">Cytostatika</highlight>
+									</p>
+								</td>
+								<td id="d1e353940" align="left">
+									<list id="Gk-07-gravid-1035" type="ol_a">
+										<listitem id="Gk-07-gravid-1036">
+											<p id="Gk-07-gravid-1037"><highlight type="italic">Kreftbehandling:</highlight> Er skadelige for fosteret, særlig i 1. trimester. Det er beskrevet flere typer misdannelser, foruten intrauterin vekstrestriksjon og abort. I dyreforsøk har alle undersøkte cytostatika vist seg å være teratogene. Hvor stor risiko de ulike cytostatika (og kombinasjoner av disse) representerer, er vanskelig å avgjøre, fordi det er relativt få gravide kvinner som er behandlet med disse legemidlene. Ved behandling i 2. og 3. trimester er risikoen mindre, og det ser ut til at de fleste kvinner da føder velskapte barn. Imidlertid foreligger det hyppig intrauterin vekstrestriksjon, prematuritet og beinmargsdepresjon, og man kan ikke se bort fra muligheten for at det kan oppstå skader som er vanskelige å diagnostisere</p>
+										</listitem>
+										<listitem id="Gk-07-gravid-1039">
+											<p id="Gk-07-gravid-1040"><highlight type="italic">Immunsuppresjon:</highlight> Risiko for teratogen effekt er sannsynligvis mindre ved de lavere doser av cytostatika som benyttes ved immunsuppresjon. <highlight type="substance">Azatioprin</highlight> er best undersøkt og synes å være forholdsvist trygt. Det er mindre data for immunsuppressiv behandling med andre cytostatika, men siden disse er teratogene i høyere doser bør de unngås helt under svangerskapet</p>
+										</listitem>
+									</list>
+								</td>
+							</tr>
+						</tbody>
+					</table>
+				</figure>
+			</section_sub-3>
+			<section_sub-3 id="ss3-10">
+				<figure id="Gk-07-319197" variant="b">
+					<table id="Gk-07-319198" group="">
+						<tbody id="d1e357005" valign="top">
+							<tr id="d1e357543">
+								<td id="d1e357544" align="left">
+									<p id="Gk-07-319285">
+										<highlight type="italic">Koksiber</highlight>
+									</p>
+								</td>
+								<td id="d1e357548" align="left">
+									<p id="Gk-07-319283">Skal ikke brukes av gravide. Erfaring med bruk hos gravide mangler</p>
+								</td>
+							</tr>
+						</tbody>
+					</table>
+				</figure>
+			</section_sub-3>
+			<section_sub-3 id="ss3-13">
+				<figure id="Gk-07-gravid-x155" variant="b">
+					<table id="Gk-07-gravid-x156" group="">
+						<tbody id="d1e358901" valign="top">
+							<tr id="d1e359305">
+								<td id="d1e359306" align="left">
+									<p id="Gk-07-gravid-3439">
+										<highlight type="italic">NSAID</highlight>
+									</p>
+								</td>
+								<td id="d1e359310" align="left">
+									<p id="Gk-07-gravid-3442"><highlight type="substance">Acetylsalisylsyre</highlight> er i noen studier rapportert å øke risikoen for misdannelser. I dyreforsøk er flere NSAID teratogene. Selv om det er motstridende data, gir selve virkningsmekanismen for alle disse virkestoffene grunn til en viss tilbakeholdenhet. NSAID kan også gi føtal nyreskade med oligohydramniosis. Mot slutten av svangerskapet bør en dessuten være forsiktig pga. risiko for blødning og lukking av ductus arteriosus in utero med pulmonal hypertensjon. Virker rihemmende. Se også <xref mid="mpublish-ref://live/Generelle/G7.xml#Gk-07-319285" type="link"/>
+ </p>
+								</td>
+							</tr>
+						</tbody>
+					</table>
+				</figure>
+			</section_sub-3>
+			<section_sub-3 id="ss3-14">
+				<figure id="Gk-07-gravid-x159" variant="b">
+					<table id="Gk-07-gravid-x160" group="">
+						<tbody id="d1e359342" valign="top">
+							<tr id="d1e359454">
+								<td id="d1e359455" align="left">
+									<p id="Gk-07-gravid-3496">
+										<highlight type="substance">Oksytocin</highlight>
+									</p>
+								</td>
+								<td id="d1e359459" align="left">
+									<p id="Gk-07-gravid-3498">Ingen kjent risiko</p>
+								</td>
+							</tr>
+							<tr id="d1e359605">
+								<td id="d1e359606">
+									<p id="ID-594278">
+										<highlight type="substance">Osimertinib</highlight>
+									</p>
+								</td>
+								<td id="d1e359610">
+									<p id="ID-594280">Erfaring med bruk hos gravide mangler. Virkningsmekanismen tilsier en mulig effekt på fosterets vekst og utvikling</p>
+								</td>
+							</tr>
+							<tr id="d1e360648">
+								<td id="d1e360649" align="left">
+									<p id="Gk-07-gravid-3969">
+										<highlight type="italic">Retinoider</highlight>
+									</p>
+								</td>
+								<td id="d1e360653" align="left">
+									<list id="Gk-07-gravid-3972" type="ol_a">
+										<listitem id="Gk-07-gravid-3973">
+											<p id="Gk-07-gravid-3974"><highlight type="italic">Systemisk bruk: </highlight><highlight type="substance">Isotretinoin</highlight> og <highlight type="substance">acitretin</highlight> induserer med høy frekvens en rekke ulike misdannelser, bl.a. i sentralnervesystemet, ansikt og hjerte. Dokumentasjonen er mest omfattende for effekten av isotretinoin. Pga. lang halveringstid må retinoider seponeres i lang tid før en ev. graviditet. Det er liten erfaring med systemisk tilførsel av <highlight type="substance">tretinoin</highlight> til gravide, men en må regne med risiko for fosterskade. Også A-vitamin selv (retinol) kan i svært høye doser virke teratogent</p>
+										</listitem>
+										<listitem id="Gk-07-gravid-3976">
+											<p id="Gk-07-gravid-3977"><highlight type="italic">Lokal bruk:</highlight> Systemisk absorpsjon av <highlight type="substance">tretinoin</highlight> er begrenset. Lokal bruk ser ikke ut til å representere risiko for misdannelser. Data mangler foreløpig for <highlight type="substance">adapalen</highlight>
+											</p>
+										</listitem>
+									</list>
+									<p id="Gk-07-gravid-3979">Se også de enkelte virkestoffene: <xref mid="mpublish-ref://live/Generelle/G7.xml#Gk-07-gravid-158" type="link"/>, <xref mid="mpublish-ref://live/Generelle/G7.xml#Gk-07-gravid-2303" type="link"/>, <xref mid="mpublish-ref://live/Generelle/G7.xml#Gk-07-gravid-4554" type="link"/>
+									</p>
+								</td>
+							</tr>
+						</tbody>
+					</table>
+				</figure>
+			</section_sub-3>
+			
+		</section_sub-2>
+	</article>
+</mbook>
