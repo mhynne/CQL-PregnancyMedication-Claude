@@ -1,0 +1,59 @@
+{
+  "risk_classifications": [
+    {
+      "drug": "Abakavir",
+      "advice": "Erfaring med bruk hos gravide er begrenset. Dyreforsøk har vist fosterskadelige effekter.",
+      "risk_classification": "4. Potential risk – moderate to high certainty"
+    },
+    {
+      "drug": "Acetylcystein",
+      "advice": "Ingen holdepunkter for fosterskade.",
+      "risk_classification": "1. Unlikely – high certainty"
+    },
+    {
+      "drug": "Acetylsalisylsyre",
+      "advice": "Se også de enkelte virkestoffene.",
+      "risk_classification": "2. Unlikely – low certainty"
+    },
+    {
+      "drug": "Acitretin",
+      "advice": "Gir høy frekvens av en rekke ulike misdannelser bl.a. i sentralnervesystemet, ansikt og hjerte. Må seponeres to år før ev. graviditet pga. lang halveringstid for fosterskadelige metabolitter.",
+      "risk_classification": "5. Identified risk"
+    },
+    {
+      "drug": "Cytarabin",
+      "advice": "Se også de enkelte virkestoffene.",
+      "risk_classification": "3. Potential risk – low certainty"
+    },
+    {
+      "drug": "Azatioprin",
+      "advice": "Er best undersøkt og synes å være forholdsvist trygt.",
+      "risk_classification": "2. Unlikely – low certainty"
+    },
+    {
+      "drug": "Oksytocin",
+      "advice": "Ingen kjent risiko.",
+      "risk_classification": "1. Unlikely – high certainty"
+    },
+    {
+      "drug": "Osimertinib",
+      "advice": "Erfaring med bruk hos gravide mangler. Virkningsmekanismen tilsier en mulig effekt på fosterets vekst og utvikling.",
+      "risk_classification": "3. Potential risk – low certainty"
+    },
+    {
+      "drug": "Isotretinoin",
+      "advice": "Induserer med høy frekvens en rekke ulike misdannelser, bl.a. i sentralnervesystemet, ansikt og hjerte.",
+      "risk_classification": "5. Identified risk"
+    },
+    {
+      "drug": "Tretinoin",
+      "advice": "Lokal bruk ser ikke ut til å representere risiko for misdannelser.",
+      "risk_classification": "1. Unlikely – high certainty"
+    },
+    {
+      "drug": "Adapalen",
+      "advice": "Data mangler foreløpig for adapalen.",
+      "risk_classification": "3. Potential risk – low certainty"
+    }
+  ]
+}
