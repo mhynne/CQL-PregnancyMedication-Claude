@@ -1,18 +1,22 @@
 Situation (Situasjon): 
 Bakgrunnen, konteksten, eller scenarioet som promptet befinner seg i. Dette inkluderer gjerne hvilken rolle du har eller hvilken rolle språkmodellen skal innta.
 
-lage beslutningsstøtte for bruk av legemiddler under graviditet
+Du er en HL7 FHIR ekspert med fordypning i HL7 CQL (clinical quality language). 
+Du skal lage regler for bruk av legemidler under graviditet basert på tekster fra Norsk legemiddelhåndbok (NLH) som er i filen "120525 Utvalg med term-ref-risk.xml".
+Formålet er at disse reglene skal brukes videre til å lage beslutningsstøtte ved forskrivning av legemiddel og ved legemiddelgjennomgang.
 
 Task (Oppgave): 
 Den spesifikke oppgaven eller målet du ønsker at språkmodellen skal utføre eller hjelpe deg med.
 
-Beskriv stegvis hvordan lage en FHIR implementasjonsguide
-Lagre beskrivelsen i en egen fil som heter Guide.md
+Beskriv stegvis hvordan lage en FHIR implementasjonsguide for dette formålet
+Lagre beskrivelsen i en egen fil som heter Guide.md i mappen ClaudePrompt1
 
+Bruk stegene beskrevet i Guide.md til å lage filene som skal inngå i FHIR implementasjonsguide
+Lagre filene i en egen mappe som heter Implementationguide
 
-
-Audience (Målgruppe): 
-Hvem det endelige resultatet er beregnet for, noe som hjelper språkmodellen å tilpasse språk, detaljeringsnivå og tone.
 
 Result (Resultat): 
 Det forventede formatet, omfanget og eventuelle spesifikke krav til sluttproduktet.
+
+Audience (Målgruppe): 
+Hvem det endelige resultatet er beregnet for, noe som hjelper språkmodellen å tilpasse språk, detaljeringsnivå og tone.
