@@ -5,9 +5,9 @@ Formålet er at disse reglene skal brukes videre til å lage beslutningsstøtte 
 <Situation>
 
 <Task> 
-Beskriv stegvis hvordan lage en FHIR implementasjonsguide for dette formålet
-Lagre beskrivelsen i en egen fil som heter Guide.md i mappen ClaudePrompt1
-Bruk stegene beskrevet i Guide.md til å lage filene som skal inngå i FHIR implementasjonsguide
+Beskriv stegvis hvordan lage en FHIR implementasjonsguide for dette formålet.
+Lagre beskrivelsen i en egen fil som heter Guide.md i mappen ClaudePrompt1.
+Bruk stegene beskrevet i Guide.md til å lage filene som skal inngå i FHIR implementasjonsguide.
 <Task>
 
 <Audience>
@@ -16,7 +16,7 @@ CQL skal være skrevet slik at de kan leses av kliniske eksperter som lager regl
 <Audience>
 
 <Result> 
-Lagre filene i en egen mappe som heter Implementationguide
+Lagre filene i en egen mappe som heter Implementationguide.
 Filene som lages skal være i .fsh dersom det er FHIR profiler og .cql dersom det er logiske regler.
 <Result>
 
