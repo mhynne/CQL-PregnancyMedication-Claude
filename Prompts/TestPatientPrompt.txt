@@ -1,0 +1,24 @@
+Du er utvikler og ekspert på FHIR. 
+Du skal teste regler for beslutningsstøtte laget i henhold til relaterte lenker i mappen “RAG”. 
+Beslutningsstøtten skal støtte helsepersonell som forskriver legemidler, og gi råd om bruk av legemidler ved graviditet. 
+For dette trenger du et sett med test-pasienter. 
+
+Lag 10 testpasienter basert på FHIR ressurs “patient” og relevante tilhørende ressurser,
+feks “medicationrequest”, “medicationstatement” eller “condition”. 
+Testpasientene skal være en blanding av menn og kvinner i ulik alder. 
+
+Enkelte kvinnelige testpasienter er gravide. 
+Dette kan angis på ulik måte i FHIR, og eksemplene skal reflektere dette. 
+
+Ganske mange av testpasientene bruker legemidler. 
+Dette kan angis på ulik måte i FHIR, og eksemplene skal reflektere dette. 
+
+For testpasientene som bruker legemidler skal de bruke legemidler angitt i filen “datasett legemidler”. 
+
+Enkelte testpasienter skal både være gravide og bruke legemidler i “datasett legemidler”.
+
+Format: Testpasientene skal lages i JSON-format. 
+Hver pasient skal være en egen mappe med ID for pasienten som filnavn. 
+Tilhørende ressurser for pasienten, feks medicationrequest, medicationstatement eller condition lagres i pasienten sin mappe. 
+
+Alle mapper for testpasienter lagres i egen mappe med navn “TestPatients”

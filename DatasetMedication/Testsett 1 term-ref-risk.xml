@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<XML-File xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Medication>
+		<snomed_ct>772187006</snomed_ct>
+		<atc>J05A F06</atc>
+		<sub_id>Gk-07-gravid-112</sub_id>
+		<substance>Abakavir</substance>
+		<advice>Erfaring med bruk hos gravide er begrenset. Dyreforsøk har vist fosterskadelige effekter. Se G7.1.1 Antivirale midler</advice>
+		<ref_1_id>Gk-07-gravid-503</ref_1_id>
+		<ref_1_name>Antivirale midler</ref_1_name>
+		<ref_1_advice>Data mangler for de fleste antivirale midler. Dette er toksiske virkestoffer (de fleste er mutagene og teratogene i forsøksdyr) som man bør være forsiktig med under graviditet, med mindre sterke indikasjoner foreligger. For aciklovir og lamivudin foreligger det imidlertid ingen holdepunkter for skadelige effekter. Ved nødvendig behandling, som ved hiv-infeksjon, vil man vanligvis kontinuere pågående effektiv behandling, og midlene brukes også for å forhindre infeksjon av barnet. Systemiske effekter kan ikke utelukkes ved lokal bruk. Se også de enkelte virkestoffene.</ref_1_advice>
+		<risk_classification>4. Potential risk – moderate to high certainty</risk_classification>
+	</Medication>
+	<Medication>
+		<snomed_ct>774424007</snomed_ct>
+		<atc>R05C B01</atc>
+		<sub_id>Gk-07-gravid-143</sub_id>
+		<substance>Acetylcystein</substance>
+		<advice>Ingen holdepunkter for fosterskade</advice>
+		<risk_classification>1. Unlikely – high certainty </risk_classification>
+	</Medication>
+	<Medication>
+		<snomed_ct>774656009</snomed_ct>
+		<atc>B01A C06, N02B A01</atc>
+		<sub_id>Gk-07-gravid-148</sub_id>
+		<substance>Acetylsalisylsyre</substance>
+		<advice>Se G7.1.14 NSAID</advice>
+		<ref_1_id>Gk-07-gravid-3439</ref_1_id>
+		<ref_1_name>NSAID</ref_1_name>
+		<ref_1_advice>Acetylsalisylsyre er i noen studier rapportert å øke risikoen for misdannelser. I dyreforsøk er flere NSAID teratogene. Selv om det er motstridende data, gir selve virkningsmekanismen for alle disse virkestoffene grunn til en viss tilbakeholdenhet. NSAID kan også gi føtal nyreskade med oligohydramniosis. Mot slutten av svangerskapet bør en dessuten være forsiktig pga. risiko for blødning og lukking av ductus arteriosus in utero med pulmonal hypertensjon. Virker rihemmende. Se også &lt;xref mid="mpublish-ref://live/Generelle/G7.xml#Gk-07-319285" type="link"/&gt;</ref_1_advice>
+		<risk_classification>4. Potential risk – moderate to high certainty</risk_classification>
+	</Medication>
+	<Medication>
+		<snomed_ct>774427000</snomed_ct>
+		<atc>D05B B02</atc>
+		<sub_id>Gk-07-gravid-158</sub_id>
+		<substance>Acitretin</substance>
+		<advice>Gir høy frekvens av en rekke ulike misdannelser bl.a. i sentralnervesystemet, ansikt og hjerte. Må seponeres to år før ev. graviditet pga. lang halveringstid for fosterskadelige metabolitter. Se G7.1.17 Retinoider</advice>
+		<ref_1_id>Gk-07-gravid-3969</ref_1_id>
+		<ref_1_name>Retinoider</ref_1_name>
+		<ref_1_advice>Systemisk bruk: Isotretinoin og acitretin induserer med høy frekvens en rekke ulike misdannelser, bl.a. i sentralnervesystemet, ansikt og hjerte. Dokumentasjonen er mest omfattende for effekten av isotretinoin. Pga. lang halveringstid må retinoider seponeres i lang tid før en ev. graviditet. Det er liten erfaring med systemisk tilførsel av tretinoin til gravide, men en må regne med risiko for fosterskade. Også A-vitamin selv (retinol) kan i svært høye doser virke teratogent. Lokal bruk: Systemisk absorpsjon av tretinoin er begrenset. Lokal bruk ser ikke ut til å representere risiko for misdannelser. Data mangler foreløpig for adapalen. Se også de enkelte virkestoffene: G7.1.1 Acitretin, G7.1.9 Isotretinoin, G7.1.19 Tretinoin</ref_1_advice>
+		<risk_classification>5. Identified risk</risk_classification>
+	</Medication>
+	<Medication>
+		<snomed_ct>773368003</snomed_ct>
+		<atc>L01B C01, L01X Y01</atc>
+		<sub_id>Gk-07-gravid-1027</sub_id>
+		<substance>Cytarabin</substance>
+		<advice>Se G7.1.3 Cytostatika</advice>
+		<ref_1_id>Gk-07-gravid-1032</ref_1_id>
+		<ref_1_name>Cytostatika</ref_1_name>
+		<ref_1_advice>a. Kreftbehandling: Er skadelige for fosteret, særlig i 1. trimester. Det er beskrevet flere typer misdannelser, foruten intrauterin vekstrestriksjon og abort. I dyreforsøk har alle undersøkte cytostatika vist seg å være teratogene. Hvor stor risiko de ulike cytostatika (og kombinasjoner av disse) representerer, er vanskelig å avgjøre, fordi det er relativt få gravide kvinner som er behandlet med disse legemidlene. Ved behandling i 2. og 3. trimester er risikoen mindre, og det ser ut til at de fleste kvinner da føder velskapte barn. Imidlertid foreligger det hyppig intrauterin vekstrestriksjon, prematuritet og beinmargsdepresjon, og man kan ikke se bort fra muligheten for at det kan oppstå skader som er vanskelige å diagnostisere. b. Immunsuppresjon: Risiko for teratogen effekt er sannsynligvis mindre ved de lavere doser av cytostatika som benyttes ved immunsuppresjon. Azatioprin er best undersøkt og synes å være forholdsvist trygt. Det er mindre data for immunsuppressiv behandling med andre cytostatika, men siden disse er teratogene i høyere doser bør de unngås helt under svangerskapet</ref_1_advice>
+		<risk_classification>5. Identified risk</risk_classification>
+	</Medication>
+	<Medication>
+		<snomed_ct>777037006</snomed_ct>
+		<atc>H01B B02</atc>
+		<sub_id>Gk-07-gravid-3496</sub_id>
+		<substance>Oksytocin</substance>
+		<advice>Ingen kjent risiko</advice>
+		<risk_classification>1. Unlikely – high certainty </risk_classification>
+	</Medication>
+	<Medication>
+		<snomed_ct>775082006</snomed_ct>
+		<atc>J02A X04</atc>
+		<sub_id>GK-07-Gravid-11212</sub_id>
+		<substance>Caspofungin</substance>
+		<advice>Erfaring med bruk hos gravide mangler</advice>
+		<risk_classification>3. Potential risk – low certainty</risk_classification>
+	</Medication>
+	<Medication>
+		<snomed_ct>775149006</snomed_ct>
+		<atc>D08A J03</atc>
+		<sub_id>Gk-07-gravid-924</sub_id>
+		<substance>Cetylpyridin</substance>
+		<advice>Opplysninger mangler, men kan antas å absorberes i liten grad systemisk ved lokal bruk</advice>
+		<risk_classification>2. Unlikely – low certainty</risk_classification>
+	</Medication>
+	<Medication>
+		<snomed_ct>776474006</snomed_ct>
+		<atc>H01C B03</atc>
+		<sub_id>Gk-07-gravid-2728</sub_id>
+		<substance>Lanreotid</substance>
+		<advice>Opplysninger mangler. Fordi sekresjon av veksthormon hemmes, kan påvirkning av fosteret ikke utelukkes</advice>
+		<risk_classification>3. Potential risk – low certainty</risk_classification>
+	</Medication>
+	<Medication>
+		<snomed_ct>776554001</snomed_ct>
+		<atc>N05A N01</atc>
+		<sub_id>Gk-07-gravid-2820</sub_id>
+		<substance>Litium</substance>
+		<advice>Overhyppighet av misdannelser, bl.a. hjertedefekter (spesielt Ebsteins anomali) har vært rapportert. Kontrollerte studier tyder på at risikoen er betydelig mindre enn opprinnelig antatt, anslagsvis en dobling. Selv om litiumbehandling i 1. trimester bør unngås der det er mulig, og hos mange kan seponeres temporært i denne perioden, kan det hos enkelte pasienter med alvorlig bipolar lidelse være riktig å fortsette behandlingen under hele svangerskapet</advice>
+		<risk_classification>4. Potential risk – moderate to high certainty</risk_classification>
+	</Medication>
+</XML-File>
