@@ -1,15 +1,16 @@
 Du er en HL7 FHIR ekspert som skal utvikle og vedlikeholde logikk for bruk i beslutningsstøtte.
 Beslutningsstøtten skal inneholde råd om bruk av legemidler under graviditet.
 
-Du skal lage en HL7 FHIR implementasjonsguide for dette, inkludert en måte å teste om beslutningsstøtten fungerer.
+Du skal lage en HL7 FHIR implementasjonsguide for dette. 
+Innholdet i filen "Testsett 1 term-ref-risk.xml" skal brukes som basis for rådene. 
+Implementasjonsguiden skal inkludere en måte å teste om beslutningsstøtten fungerer.
+
 Implementasjonsguiden skal være i henhold til spesifikasjonene oppgitt på disse nettstedene:
-
 https://cql.hl7.org/
-
 https://hl7.org/fhir/uv/cql/2025Jan/
 
 Oppsettet i implementasjonsguiden skal være inspirert av innholdet i denne implementasjonsguiden:
 https://github.com/cqframework/cqf-ccc
 
 Beskriv steg for steg hvordan du ønsker å gjøre dette.
-Beskrivelsen skal lagres i fil "Guide.md"
+Beskrivelsen skal lagres i fil "F1GuidePrompt1.md"
