@@ -1,0 +1,57 @@
+[
+  {
+    "testCaseId": "TC1",
+    "description": "Pregnant patient using Abakavir",
+    "input": {
+      "patientId": "patient2",
+      "medication": "Abakavir"
+    },
+    "expectedOutput": {
+      "risk": "4. Potential risk – moderate to high certainty"
+    }
+  },
+  {
+    "testCaseId": "TC2",
+    "description": "Pregnant patient using Acetylcystein",
+    "input": {
+      "patientId": "patient3",
+      "medication": "Acetylcystein"
+    },
+    "expectedOutput": {
+      "risk": "1. Unlikely – high certainty"
+    }
+  },
+  {
+    "testCaseId": "TC3",
+    "description": "Pregnant patient using Acetylsalisylsyre",
+    "input": {
+      "patientId": "patient4",
+      "medication": "Acetylsalisylsyre"
+    },
+    "expectedOutput": {
+      "risk": "4. Potential risk – moderate to high certainty"
+    }
+  },
+  {
+    "testCaseId": "TC4",
+    "description": "Pregnant patient using Oksytocin",
+    "input": {
+      "patientId": "patient1",
+      "medication": "Oksytocin"
+    },
+    "expectedOutput": {
+      "risk": "1. Unlikely – high certainty"
+    }
+  },
+  {
+    "testCaseId": "TC5",
+    "description": "Non-pregnant patient using Xylometazolin",
+    "input": {
+      "patientId": "patient6",
+      "medication": "Xylometazolin"
+    },
+    "expectedOutput": {
+      "risk": "Unknown risk"
+    }
+  }
+]
