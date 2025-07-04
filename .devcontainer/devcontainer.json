@@ -1,0 +1,20 @@
+{
+  "name": "CQL Development Environment",
+  "image": "mcr.microsoft.com/devcontainers/java:1-21-bullseye",  
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "cqframework.cql",        
+        "github.copilot",
+        "github.copilot-chat"
+      ],
+      "settings": {
+        "java.jdt.ls.java.home": "/usr/local/sdkman/candidates/java/current"       
+      }
+    }
+  },  
+  "remoteUser": "vscode",
+  "mounts": [
+    "source=${localWorkspaceFolder}/.devcontainer/cache,target=/home/vscode/.cache,type=bind,consistency=cached"
+  ]
+}
