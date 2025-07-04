@@ -1,0 +1,20 @@
+{
+  "resourceType": "Patient",
+  "id": "patient5",
+  "gender": "female",
+  "birthDate": "1995-09-08",
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/patient-pregnancyStatus",
+      "valueCodeableConcept": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "77386006",
+            "display": "Pregnant"
+          }
+        ]
+      }
+    }
+  ]
+}

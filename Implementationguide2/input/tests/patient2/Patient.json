@@ -1,0 +1,33 @@
+{
+  "resourceType": "Patient",
+  "id": "patient2",
+  "gender": "female",
+  "birthDate": "1985-11-23",
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/patient-pregnancyStatus",
+      "valueCodeableConcept": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "77386006",
+            "display": "Pregnant"
+          }
+        ]
+      }
+    }
+  ],
+  "medication": [
+    {
+      "medicationCodeableConcept": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "772187006",
+            "display": "Abakavir"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+Step-by-step plan for implementing decision support logic for medication use during pregnancy using FHIR CQL:
+
+1. Analyze the requirements and relevant files:
+   - Review the HL7 CQL implementation guide (https://hl7.org/fhir/uv/cql/2025Jan/).
+   - Examine "Testsett1 term-ref-risk.xml" for mapping medicines to advice and risk classification.
+   - Examine "medicines.xml" for medicine codes.
+   - Examine "Testpasienter.json" for test case data.
+
+2. Extract and define code systems:
+   - Parse "Testsett1 term-ref-risk.xml" to generate a CQL code system for risk classification.
+   - Parse "medicines.xml" to generate a CQL code system for medicines.
+
+3. Define value sets:
+   - Create value sets for high-risk medications and risk classifications using the extracted code systems.
+
+4. Implement CQL logic:
+   - Identify if the patient is pregnant (using FHIR resources such as Condition or Observation).
+   - Check if a requested medication is in the high-risk value set.
+   - If both conditions are met, return the appropriate advice and risk classification from the mapping.
+   - Add error handling for missing or invalid data.
+
+5. Write CQL code with clear comments explaining each step.
+
+6. Generate test cases:
+   - Use "Testpasienter.json" to create test cases that cover different scenarios (pregnant/not pregnant, high-risk/low-risk medication).
+
+7. Validate and iterate:
+   - Test the CQL logic using the generated test cases.
+   - Refine logic and error handling as needed.
+
+8. Follow best practices:
+   - Adhere to CQL formatting and usage guidelines (https://github.com/cqframework/CQL-Formatting-and-Usage-Wiki).
+
+---
+
+The next step is to extract the necessary code systems and value sets from the XML files and then implement the CQL logic. Each step will be documented and code will include clear comments.
