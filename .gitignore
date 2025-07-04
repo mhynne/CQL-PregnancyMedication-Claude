@@ -1,0 +1,42 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# VS Code
+.vscode/
+.history/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.*
+
+# Build and test outputs
+dist/
+build/
+coverage/
+input/tests/results/
+
+# FHIR and CQL generated/intermediate files
+*.fsh.generated
+*.cql.generated
+*.json.generated
+
+# Misc
+*.swp
+*.swo
+~$*
