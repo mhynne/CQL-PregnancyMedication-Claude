@@ -1,3 +1,0 @@
-Som en HL7 FHIR ekspert ønsker jeg å lage beslutningsstøtte for bruk av legemiddler under graviditet.
-Beskriv stegvis hvordan jeg bør lage en FHIR implementasjonsguide for dette.
-Legg beskrivelsen i en egen fil som heter Guide.md

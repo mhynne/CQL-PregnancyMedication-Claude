@@ -1,8 +1,0 @@
-Situation: 
-Begin by setting the stage. Describe the current scenario, context, or background information relevant to the task at hand. This helps the AI understand the foundation upon which to build its response.
-
-Purpose: Clearly articulate the purpose or goal of the interaction. What do you aim to achieve with the AI's assistance? Defining this upfront ensures the AI's efforts are aligned with your objectives.
-
-Action: Specify the action or task you want the AI to undertake. This could range from generating content to analyzing data or solving a specific problem. The clearer the action, the more targeted the AI's response will be.
-
-Result: Envision the desired outcome. What does success look like? Detailing the expected result helps measure the effectiveness of the AI's response and ensures it meets your requirements.
