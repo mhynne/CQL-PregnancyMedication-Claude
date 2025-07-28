@@ -1,0 +1,23 @@
+{
+  "resourceType": "ValueSet",
+  "id": "riskclassification-valueset",
+  "url": "http://example.org/fhir/ValueSet/risk-classification",
+  "name": "RiskClassificationValueSet",
+  "title": "Risk Classification ValueSet",
+  "status": "active",
+  "description": "All risk classification codes, extracted from Testsett1 term-ref-risk.xml.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://example.org/fhir/CodeSystem/risk-classification",
+        "concept": [
+          { "code": "1", "display": "Unlikely – high certainty" },
+          { "code": "2", "display": "Unlikely – low certainty" },
+          { "code": "3", "display": "Potential risk – low certainty" },
+          { "code": "4", "display": "Potential risk – moderate to high certainty" },
+          { "code": "5", "display": "Identified risk" }
+        ]
+      }
+    ]
+  }
+}

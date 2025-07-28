@@ -1,0 +1,61 @@
+{
+  "resourceType": "ValueSet",
+  "id": "medicines-valueset",
+  "url": "http://example.org/fhir/ValueSet/medicines",
+  "name": "MedicinesValueSet",
+  "title": "Medicines ValueSet",
+  "status": "active",
+  "description": "All SNOMED CT codes for medicines, extracted from medicines.xml.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://snomed.info/sct",
+        "concept": [
+          { "code": "772187006", "display": "Abakavir" },
+          { "code": "774424007", "display": "Acetylcystein" },
+          { "code": "774656009", "display": "Acetylsalisylsyre" },
+          { "code": "774427000", "display": "Acitretin" },
+          { "code": "773368003", "display": "Cytarabin" },
+          { "code": "777037006", "display": "Oksytocin" },
+          { "code": "775082006", "display": "Caspofungin" },
+          { "code": "775149006", "display": "Cetylpyridin" },
+          { "code": "776474006", "display": "Lanreotid" },
+          { "code": "776554001", "display": "Litium" },
+          { "code": "777959005", "display": "Xylometazolin" },
+          { "code": "777969004", "display": "Zanamivir" },
+          { "code": "777985009", "display": "Ziprasidon" },
+          { "code": "776852006", "display": "Nafarelin" },
+          { "code": "777914002", "display": "Vankomycin" },
+          { "code": "777927003", "display": "Verapamil" },
+          { "code": "18414002", "display": "Vitamin D" },
+          { "code": "23433006", "display": "Vitamin D" },
+          { "code": "777502000", "display": "Skopolamin" },
+          { "code": "386976000", "display": "Mykofenolat" },
+          { "code": "441632007", "display": "Mykofenolat" },
+          { "code": "426216009", "display": "Mykofenolat" },
+          { "code": "22606007", "display": "Vitamin K" },
+          { "code": "66656000", "display": "Vitamin K" },
+          { "code": "412244007", "display": "Vitamin K" },
+          { "code": "422073002", "display": "Vitamin K" },
+          { "code": "126238009", "display": "Vitamin K" },
+          { "code": "776243007", "display": "Hydrokodon" },
+          { "code": "779493009", "display": "Hydrokortison" },
+          { "code": "779491006", "display": "Hydrokortison" },
+          { "code": "779490007", "display": "Hydrokortison" },
+          { "code": "779492004", "display": "Hydrokortison" },
+          { "code": "779497005", "display": "Hydrokortison" },
+          { "code": "776292001", "display": "Ibutilid" },
+          { "code": "776336004", "display": "Inotuzumab" },
+          { "code": "1088481000202101", "display": "Interferon beta" },
+          { "code": "774640004", "display": "Artemeter" },
+          { "code": "776978001", "display": "Olaparib" },
+          { "code": "777006006", "display": "Oseltamivir" },
+          { "code": "777808008", "display": "Topiramat" },
+          { "code": "776973005", "display": "Ofloksacin" },
+          { "code": "777067000", "display": "Paracetamol" },
+          { "code": "777537002", "display": "Simvastatin" }
+        ]
+      }
+    ]
+  }
+}

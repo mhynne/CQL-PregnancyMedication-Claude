@@ -1,0 +1,80 @@
+library MedicationSafetyRules version '1.0.0'
+
+using FHIR version '4.0.1'
+
+include FHIRHelpers version '4.0.1'
+
+codesystem "SNOMEDCT": 'http://snomed.info/sct'
+codesystem "RiskClassification": 'http://example.org/fhir/CodeSystem/risk-classification'
+
+valueset "Medicines": 'http://example.org/fhir/ValueSet/medicines'
+valueset "Risk Classifications": 'http://example.org/fhir/ValueSet/risk-classification'
+
+context Patient
+
+// Identify if the patient is pregnant
+// Looks for a Condition or Observation indicating pregnancy
+// SNOMED CT code 77386006 = "Pregnant"
+define "Is Pregnant":
+  exists (
+    [Observation: Code '77386006' from "SNOMEDCT"]
+      union
+    [Condition: Code '77386006' from "SNOMEDCT"]
+  )
+
+// Get all medications for the patient
+// Assumes MedicationRequest or MedicationStatement resources are available
+// Error handling: returns empty if no medications found
+define "Patient Medications":
+  ( [MedicationRequest] MR
+      where MR.status in { 'active', 'completed' }
+      return MR.medication as CodeableConcept
+  )
+  union
+  ( [MedicationStatement] MS
+      where MS.status in { 'active', 'completed' }
+      return MS.medication as CodeableConcept
+  )
+
+// Check if any medication is high risk (risk classification 4 or 5)
+define "High Risk Medication Requested":
+  exists (
+    "Patient Medications" M
+      where exists (M.coding C where C in "Medicines")
+        and (
+          GetRiskClassification(M) = '4' or GetRiskClassification(M) = '5'
+        )
+  )
+
+// Get risk classification for a medication
+define function GetRiskClassification(medication CodeableConcept):
+  case
+    when exists (medication.coding C where C.code = '774427000') then '5' // Acitretin
+    when exists (medication.coding C where C.code = '774656009') then '4' // Acetylsalisylsyre
+    when exists (medication.coding C where C.code = '775149006') then '2' // Cetylpyridin
+    else null
+  end
+
+// Get advice for a medication
+define function GetAdvice(medication CodeableConcept):
+  case
+    when exists (medication.coding C where C.code = '774427000') then 'High risk of malformations. Discontinue 2 years before pregnancy.'
+    when exists (medication.coding C where C.code = '774656009') then 'NSAIDs may increase risk of malformations. Use with caution.'
+    when exists (medication.coding C where C.code = '775149006') then 'Limited data, likely low systemic absorption.'
+    else null
+  end
+
+// Main rule: If pregnant and high-risk medication requested, return advice and risk classification
+define "Medication Safety Advice":
+  if "Is Pregnant" and "High Risk Medication Requested" then
+    (
+      "Patient Medications" M
+        where exists (M.coding C where C in "Medicines")
+          and (GetRiskClassification(M) = '4' or GetRiskClassification(M) = '5')
+        return {
+          medication: M,
+          riskClassification: GetRiskClassification(M),
+          advice: GetAdvice(M)
+        }
+    )
+  else null
