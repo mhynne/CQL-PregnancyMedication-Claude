@@ -12,7 +12,7 @@
     ]
   },
   "subject": {
-    "reference": "Patient/P1"
+    "reference": "P1"
   },
   "valueCodeableConcept": {
     "coding": [
