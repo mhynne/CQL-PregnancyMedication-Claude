@@ -1,3 +1,0 @@
-CQL: /workspaces/Masteroppgave/Implementasjonsguide1
-No terminology found at /workspaces/Masteroppgave/input/vocabulary/valueset. Evaluation may fail if terminology is required.
-No data found at /workspaces/Masteroppgave/input/tests. Evaluation may fail if data is required.
