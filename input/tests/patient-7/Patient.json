@@ -1,14 +1,14 @@
 {
   "resourceType": "Patient",
-  "id": "P2",
+  "id": "patient-7",
   "gender": "female",
-  "birthDate": "1996-03-15",
+  "birthDate": "1990-09-09",
   "name": [
     {
       "use": "official",
       "family": "Test",
       "given": [
-        "Birgitte"
+        "Grethe"
       ]
     }
   ]

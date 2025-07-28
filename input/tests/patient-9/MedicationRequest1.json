@@ -1,6 +1,6 @@
 {
   "resourceType": "MedicationRequest",
-  "id": "P3-med1",
+  "id": "P9-med1",
   "status": "active",
   "intent": "order",
   "medicationCodeableConcept": {
@@ -13,7 +13,7 @@
     ]
   },
   "subject": {
-    "reference": "Patient/P3"
+    "reference": "Patient/patient-9"
   },
   "dosageInstruction": [
     {
