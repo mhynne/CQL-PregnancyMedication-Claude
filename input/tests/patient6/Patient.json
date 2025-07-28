@@ -1,0 +1,19 @@
+{
+  "resourceType": "Patient",
+  "id": "patient6",
+  "gender": "male",
+  "birthDate": "1980-01-15",
+  "medication": [
+    {
+      "medicationCodeableConcept": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "777959005",
+            "display": "Xylometazolin"
+          }
+        ]
+      }
+    }
+  ]
+}

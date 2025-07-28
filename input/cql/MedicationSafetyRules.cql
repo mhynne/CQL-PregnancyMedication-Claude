@@ -47,21 +47,22 @@ define "High Risk Medication Requested":
 // This would typically be implemented via a lookup table or terminology service
 // Here, we use a placeholder function
 // Error handling: returns null if not found
+
+// Use .coding to access codes in CodeableConcept
 define function GetRiskClassification(medication CodeableConcept):
-  // Placeholder: Replace with actual mapping logic or terminology lookup
   case
-    when medication.coding[0].code = '774427000' then '5. Identified risk'
-    when medication.coding[0].code = '774656009' then '4. Potential risk – moderate to high certainty'
-    when medication.coding[0].code = '775149006' then '2. Unlikely – low certainty'
+    when exists (medication.coding C where C.code = '774427000') then '5. Identified risk'
+    when exists (medication.coding C where C.code = '774656009') then '4. Potential risk – moderate to high certainty'
+    when exists (medication.coding C where C.code = '775149006') then '2. Unlikely – low certainty'
     else null
   end
 
+
 define function GetAdvice(medication CodeableConcept):
-  // Placeholder: Replace with actual mapping logic or terminology lookup
   case
-    when medication.coding[0].code = '774427000' then 'High risk of malformations. Discontinue 2 years before pregnancy.'
-    when medication.coding[0].code = '774656009' then 'NSAIDs may increase risk of malformations. Use with caution.'
-    when medication.coding[0].code = '775149006' then 'Limited data, likely low systemic absorption.'
+    when exists (medication.coding C where C.code = '774427000') then 'High risk of malformations. Discontinue 2 years before pregnancy.'
+    when exists (medication.coding C where C.code = '774656009') then 'NSAIDs may increase risk of malformations. Use with caution.'
+    when exists (medication.coding C where C.code = '775149006') then 'Limited data, likely low systemic absorption.'
     else null
   end
 
