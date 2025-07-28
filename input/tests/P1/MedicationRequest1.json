@@ -13,7 +13,7 @@
     ]
   },
   "subject": {
-    "reference": "P1"
+    "reference": "Patient/patient-1"
   },
   "dosageInstruction": [
     {
