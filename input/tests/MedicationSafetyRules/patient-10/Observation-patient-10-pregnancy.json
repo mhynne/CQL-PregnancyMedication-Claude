@@ -1,6 +1,6 @@
 {
   "resourceType": "Observation",
-  "id": "patient-1-pregnancy",
+  "id": "patient-10-pregnancy",
   "status": "final",
   "code": {
     "coding": [
@@ -12,14 +12,14 @@
     ]
   },
   "subject": {
-    "reference": "Patient/patient-1"
+    "reference": "Patient/patient-10"
   },
   "valueCodeableConcept": {
     "coding": [
       {
         "system": "http://snomed.info/sct",
-        "code": "77386006",
-        "display": "Pregnant"
+        "code": "60001007",
+        "display": "Not pregnant"
       }
     ]
   }
