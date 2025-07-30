@@ -1,6 +1,6 @@
 {
   "resourceType": "Observation",
-  "id": "P4-pregnancy",
+  "id": "patient-2-pregnancy",
   "status": "final",
   "code": {
     "coding": [
@@ -12,7 +12,7 @@
     ]
   },
   "subject": {
-    "reference": "Patient/patient-4"
+    "reference": "Patient/patient-2"
   },
   "valueCodeableConcept": {
     "coding": [
