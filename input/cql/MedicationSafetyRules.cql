@@ -6,6 +6,7 @@ include FHIRHelpers version '4.0.1'
 
 codesystem "SNOMEDCT": 'http://snomed.info/sct'
 codesystem "RiskClassification": 'http://example.org/fhir/CodeSystem/risk-classification'
+codesystem "LOINC": 'http://loinc.org'
 
 valueset "Medicines": 'http://example.org/fhir/ValueSet/medicines'
 valueset "Risk Classifications": 'http://example.org/fhir/ValueSet/risk-classification'
@@ -14,11 +15,15 @@ context Patient
 
 // Identify if the patient is pregnant
 // Looks for a Condition or Observation indicating pregnancy
-// SNOMED CT code 77386006 = "Pregnant"
+// LOINC 21006-3 = "Pregnancy status" (value pregnant = SNOMED 77386006)
 define "Is Pregnant":
   exists (
-    [Observation: Code '77386006' from "SNOMEDCT"]
-      union
+    [Observation: Code '21006-3' from "LOINC"] O
+      where O.value is CodeableConcept
+        and exists (O.value.coding C where C.code = '77386006' and C.system = 'http://snomed.info/sct')
+  )
+  or
+  exists (
     [Condition: Code '77386006' from "SNOMEDCT"]
   )
 
