@@ -1,6 +1,6 @@
 {
   "resourceType": "Observation",
-  "id": "P1-pregnancy",
+  "id": "patient-1-pregnancy",
   "status": "final",
   "code": {
     "coding": [
