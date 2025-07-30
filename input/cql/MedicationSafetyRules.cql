@@ -28,17 +28,24 @@ define "Is Pregnant":
   )
 
 // Get all medications for the patient
-// Assumes MedicationRequest or MedicationStatement resources are available
-// Error handling: returns empty if no medications found
+// Handles FHIR R4: medication as CodeableConcept or Reference (only CodeableConcept supported here)
 define "Patient Medications":
   ( [MedicationRequest] MR
       where MR.status in { 'active', 'completed' }
-      return MR.medication as CodeableConcept
+      return
+        case
+          when MR.medication is CodeableConcept then MR.medication as CodeableConcept
+          else null
+        end
   )
   union
   ( [MedicationStatement] MS
       where MS.status in { 'active', 'completed' }
-      return MS.medication as CodeableConcept
+      return
+        case
+          when MS.medication is CodeableConcept then MS.medication as CodeableConcept
+          else null
+        end
   )
 
 // Check if any medication is high risk (risk classification 4 or 5)
