@@ -3,7 +3,7 @@
   "id": "patient-1-med1",
   "status": "active",
   "intent": "order",
-  "medicationCodeableConcept": {
+  "medication": {
     "coding": [
       {
         "system": "http://snomed.info/sct",
