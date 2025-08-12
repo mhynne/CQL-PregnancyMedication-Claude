@@ -1,0 +1,18 @@
+{
+  "resourceType": "MedicationRequest",
+  "id": "medreq-14-1",
+  "status": "active",
+  "intent": "order",
+  "subject": {
+    "reference": "Patient/patient-14"
+  },
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "774424007",
+        "display": "Acetylcystein"
+      }
+    ]
+  }
+}

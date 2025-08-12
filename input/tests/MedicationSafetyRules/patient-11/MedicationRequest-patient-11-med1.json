@@ -1,0 +1,18 @@
+{
+  "resourceType": "MedicationRequest",
+  "id": "medreq-11-1",
+  "status": "active",
+  "intent": "order",
+  "subject": {
+    "reference": "Patient/patient-11"
+  },
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "774427000",
+        "display": "Acitretin"
+      }
+    ]
+  }
+}

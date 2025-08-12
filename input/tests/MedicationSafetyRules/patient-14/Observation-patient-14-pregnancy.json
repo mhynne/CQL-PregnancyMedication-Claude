@@ -1,0 +1,26 @@
+{
+  "resourceType": "Observation",
+  "id": "pregnancy-status-14",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "21006-3",
+        "display": "Pregnancy status"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/patient-14"
+  },
+  "valueCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "60001007",
+        "display": "Not pregnant"
+      }
+    ]
+  }
+}

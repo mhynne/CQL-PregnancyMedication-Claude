@@ -1,0 +1,18 @@
+{
+  "resourceType": "MedicationRequest",
+  "id": "medreq-17-1",
+  "status": "active",
+  "intent": "order",
+  "subject": {
+    "reference": "Patient/patient-17"
+  },
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "775082006",
+        "display": "Caspofungin"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "resourceType": "MedicationRequest",
+  "id": "medreq-20-1",
+  "status": "active",
+  "intent": "order",
+  "subject": {
+    "reference": "Patient/patient-20"
+  },
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "772187006",
+        "display": "Abakavir"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "resourceType": "MedicationRequest",
+  "id": "medreq-18-1",
+  "status": "active",
+  "intent": "order",
+  "subject": {
+    "reference": "Patient/patient-18"
+  },
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "776474006",
+        "display": "Lanreotid"
+      }
+    ]
+  }
+}
