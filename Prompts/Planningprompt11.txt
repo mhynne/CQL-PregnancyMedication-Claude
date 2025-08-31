@@ -8,7 +8,6 @@ If a patient is pregnant and a medication with a risk classification is requeste
 ### 1. CQL Standards Compliance
 - Follow HL7 CQL 1.5 specification: https://cql.hl7.org/
 - Use FHIR R4 implementation guide for CQL: https://hl7.org/fhir/uv/cql/2025Jan/
-- Use FHIRHelpers.cql 
 
 ### 2. CQL Library Requirements
 - Link to valuesets using canonical URLs: `http://example.org/fhir/ValueSet/medicines` and `http://example.org/fhir/ValueSet/risk-classification`
