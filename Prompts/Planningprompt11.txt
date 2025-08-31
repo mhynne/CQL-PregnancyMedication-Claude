@@ -13,7 +13,8 @@ If a patient is pregnant and a medication with a risk classification is requeste
 ### 2. CQL Library Requirements
 - Link to valuesets using canonical URLs: `http://example.org/fhir/ValueSet/medicines` and `http://example.org/fhir/ValueSet/risk-classification`
 - Map medications to risk classifications based on `@Testsett 1 term-ref-risk.xml`
-- Execution of CQL evaluates patients in folder input/tests and generates a file in folder input/results. This file should
+- FHIR resources for the testpatients can be found in folder tests/MedicationSafetyRules
+- The CQL should
   - identify if the patient is pregnant 
   - identify if the patient is using a medication with a risk classification
   - display the risk classification if the patient is both pregnant and are using medication(s) with a risk classification 
@@ -27,8 +28,5 @@ If a patient is pregnant and a medication with a risk classification is requeste
 4. Include comprehensive comments explaining logic
 
 ## Success Criteria
-- ✅ All CQL files compile without errors
-- ✅ Basic FHIR resource access works
-- ✅ Risk assessment functions execute
-- ✅ Pregnancy detection logic functions
-- ✅ Integration between libraries works
+- All CQL files compile without errors
+- Basic FHIR resource access works
