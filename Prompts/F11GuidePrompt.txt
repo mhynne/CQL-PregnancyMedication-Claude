@@ -1,0 +1,64 @@
+# Plan for Implementing Decision Support Logic for Medication Use During Pregnancy
+
+## Objective
+Implement logic in HL7 CQL to provide decision support for medication use during pregnancy. The logic will identify if a patient is pregnant and using a medication with a risk classification, and display the associated risk classification and advice.
+
+## Key Requirements
+
+### 1. CQL Standards Compliance
+- Follow HL7 CQL 1.5 specification: https://cql.hl7.org/
+- Use FHIR R4 implementation guide for CQL: https://hl7.org/fhir/uv/cql/2025Jan/
+- Use FHIRHelpers.cql and FHIRCommon.cql
+
+### 2. CQL Library Requirements
+- Link to valuesets using canonical URLs: `http://example.org/fhir/ValueSet/medicines` and `http://example.org/fhir/ValueSet/risk-classification`
+- Map medications to risk classifications based on `Testsett 1 term-ref-risk.xml`
+- FHIR resources for the test patients can be found in the `tests/MedicationSafetyRules` folder
+- The CQL should:
+  - Identify if the patient is pregnant
+  - Identify if the patient is using a medication with a risk classification
+  - Display the risk classification and advice if both conditions are met
+
+### 3. Output Requirements
+- Save CQL files in the `input/cql` folder
+- Include comprehensive comments explaining the logic
+
+## Implementation Strategy
+
+### A. Start Simple, Build Up
+1. Create a minimal test version first
+2. Validate basic FHIR resource access
+3. Test individual functions before combining
+4. Use an incremental complexity approach
+
+### B. Step-by-Step Plan
+
+#### Step 1: Create Minimal Test Version
+- Include necessary libraries (`FHIRHelpers.cql` and `FHIRCommon.cql`)
+- Define value sets for medicines and risk classifications
+- Write logic to identify if a patient is pregnant
+
+#### Step 2: Validate Basic FHIR Resource Access
+- Access FHIR resources for:
+  - Observations to check if the patient is pregnant
+  - MedicationRequests to identify medications with risk classifications
+
+#### Step 3: Map Medications to Risk Classifications
+- Use `Testsett 1 term-ref-risk.xml` to map medications to their respective risk classifications and advice
+
+#### Step 4: Combine Logic
+- Identify if the patient is pregnant
+- Check if the patient is using a medication with a risk classification
+- Display the risk classification and advice for the medication
+
+#### Step 5: Test and Validate
+- Test the logic using FHIR resources in the `tests/MedicationSafetyRules` folder
+- Ensure the CQL compiles without errors
+
+#### Step 6: Document and Finalize
+- Add comprehensive comments explaining the logic
+- Save the final CQL file in the `input/cql` folder
+
+## Success Criteria
+- All CQL files compile without errors
+- Basic FHIR resource access works
