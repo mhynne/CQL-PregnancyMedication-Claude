@@ -27,6 +27,16 @@ If a patient is pregnant and a medication with a risk classification is requeste
 3. Save CQL files in input/cql folder  
 4. Include comprehensive comments explaining logic
 
+
+## Implementation Strategy
+
+### A. Start Simple, Build Up
+1. Create minimal test version first
+2. Validate basic FHIR resource access
+3. Test individual functions before combining
+4. Use incremental complexity approach
+
+
 ## Success Criteria
 - All CQL files compile without errors
 - Basic FHIR resource access works
