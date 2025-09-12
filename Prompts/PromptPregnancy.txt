@@ -1,0 +1,35 @@
+Act as a HL7 CQL (Clinical Quality Language) expert with extensive experience in HL7 FHIR. I need to implement simple logic for decision support for medication use during pregnancy using CQL with FHIR.
+
+First, generate cql that identifies if a patient is pregnant or not
+
+A pregnant patient will have an observation resource  this information
+
+  "resourceType": "Observation",
+  "id": "P3-pregnancy",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "21006-3",
+        "display": "Pregnancy status"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/patient-3"
+  },
+  "valueCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "77386006",
+        "display": "Pregnant"
+      
+
+### 1. CQL Standards Compliance
+- Follow HL7 CQL 1.5 specification: https://cql.hl7.org/
+- Use FHIR R4 implementation guide for CQL: https://hl7.org/fhir/uv/cql/2025Jan/
+
+## Output Requirements
+1. Save CQL files in input/cql folder  
