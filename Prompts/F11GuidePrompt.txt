@@ -1,0 +1,63 @@
+Title: CQL Plan for Pregnancy Medication Safety (F11)
+
+Objective
+- If a patient is pregnant and a medication with a risk classification is requested, return the drug advice and the risk classification.
+
+References
+- CQL 1.5: https://cql.hl7.org/
+- FHIR R4 CQL IG: https://hl7.org/fhir/uv/cql/2025Jan/
+
+Assumptions
+- Pregnancy is represented by Observation code LOINC 21006-3 with value SNOMED 77386006 (Pregnant) in the test data.
+- Medications in MedicationRequest are represented with medicationCodeableConcept SNOMED CT codes (system http://snomed.info/sct).
+- Risk classification and advice are derived from DatasetMedication/Testsett 1 term-ref-risk.xml. For this step, we map a subset present in medicines-valueset.json for demonstration and can expand as needed.
+- ValueSet canonical URLs:
+  - Medicines: http://example.org/fhir/ValueSet/medicines
+  - Risk classification: http://example.org/fhir/ValueSet/risk-classification
+
+Data model & libraries
+- Use FHIR version 4.0.1
+- Include FHIRHelpers 4.0.1
+- Use CodeSystem declarations for LOINC, SNOMED, and a local risk-classification code system if needed for the code value; otherwise carry risk as string/text.
+
+Implementation steps
+1) Library skeleton
+   - library MedicationPregnancySafety version '1.0.0'
+   - using FHIR version '4.0.1'
+   - include FHIRHelpers version '4.0.1'
+   - declare ValueSets for medicines and risk-classification (by canonical URLs).
+
+2) Pregnancy detection
+   - Define codes: LOINC 21006-3, SNOMED 77386006.
+   - Define IsPregnant: exists Observation where code ~ 21006-3 and valueCodeableConcept contains 77386006 and status in ['final','amended','corrected'] and effective is within last 2 years (optional; can be omitted to match tests). For tests, omit date filter.
+
+3) Medication retrieval
+   - Retrieve active MedicationRequests for the patient.
+   - Filter where medicationCodeableConcept in medicines ValueSet.
+
+4) Mapping table
+   - Create a list of records keyed by SNOMED code string with: riskCode (1-5), riskText, advice text, substance display.
+   - Populate from sample XML entries present in project: Abakavir(4), Acetylcystein(1), Acetylsalisylsyre(4), Acitretin(5), Cytarabin(5), Oksytocin(1), Caspofungin(3), Cetylpyridin(2), Lanreotid(3), Litium(4).
+
+5) Join meds to mapping
+   - For each qualifying MedicationRequest, match its SNOMED code to mapping entry.
+   - Produce list of tuples: {medCode, medDisplay, riskCode, riskText, advice}.
+
+6) Decision logic
+   - If IsPregnant then return the joined list; otherwise empty.
+
+7) Output selectors
+   - Define expressions:
+     - Pregnant: IsPregnant
+     - PregnancyMedicationRisks: list of joined tuples
+     - AdviceTexts: list of advice strings (for easy display)
+
+8) Comments & documentation
+   - Add comprehensive CQL comments explaining each block, codes, and assumptions.
+
+9) Validation
+   - Ensure syntax is valid CQL 1.5 and FHIRHelpers references are correct.
+   - If a build tool is available, run cql-to-elm; else perform manual syntax review.
+
+Next step
+- Implement the library skeleton with value sets and pregnancy detection.
